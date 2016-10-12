@@ -20,10 +20,20 @@ in the Operator classes. This allows getting multiple expressions (separated by 
 
 ## The Calculation Engine
 
+### The Calculate(String Expression) Method - 
+
+Every mathematical engine has this method which returns the result.
+
 The calculation engine is divided into specific engines for simplicity - 
+
 1. Scientific Engine
+
 2. Complex Engine
 
 ### The Scientific Engine
 
 This engine solves normal expressions with real numbers. The trigonometric and logarithmic functions are support fully. Expressions are solved following BODMAS. 
+
+### The Complex Engine
+
+This engine solves expression bit slower, but supports complex numbers. This makes it flexible against complex number, but it deprecates default functions (trigonometric and log functions should be implemented by the user if needed) and the exponent operator. Custom functions may be inserted to the engine
